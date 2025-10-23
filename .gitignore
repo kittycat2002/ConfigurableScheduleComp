@@ -1,0 +1,12 @@
+_PublisherPlus.xml
+.idea
+.vs
+*.dds
+*.DotSettings.user
+Library
+Logs
+obj
+Packages
+Temp
+Thumbs.db
+UserSettings

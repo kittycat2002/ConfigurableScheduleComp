@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1369585969
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8da51ff915726926a088c9d9bcb7dca0
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 0df1dec30b5d061d422d3e6493d27647
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8da51ff915726926a088c9d9bcb7dca0
+HashAppended: 0
+ClassTypes:
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Data/XYZ.NekoGaming.RimWorld.ConfigurableScheduleComp/Materials/Custom_MulticolorMaskUI.shader
+Dependencies: []

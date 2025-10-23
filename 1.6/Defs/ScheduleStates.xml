@@ -1,0 +1,15 @@
+<Defs>
+    <ConfigurableScheduleComp.ConfigurableScheduleStateDef>
+        <defName>None</defName>
+        <label>none</label>
+        <color>(0.447,0.447,0.447)</color>
+    </ConfigurableScheduleComp.ConfigurableScheduleStateDef>
+
+    <ConfigurableScheduleComp.ConfigurableScheduleStateDef>
+        <defName>Scheduled</defName>
+        <label>On</label>
+        <signalStart>ScheduledOn</signalStart>
+        <signalEnd>ScheduledOff</signalEnd>
+        <color>(0.522,0.522,0.240)</color>
+    </ConfigurableScheduleComp.ConfigurableScheduleStateDef>
+</Defs>
