@@ -77,7 +77,6 @@ public class CompConfigurableSchedule : ThingComp
 	{
 		int num = (int)(GenLocalDate.DayPercent(parent) * 24);
 		if (num > 23) num = 23;
-		Log.Message(num);
 		State = scheduledTimes[num];
 	}
 
